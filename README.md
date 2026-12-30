@@ -18,6 +18,7 @@
 * [Kaeno-TraderScrolling](https://sp-mod.com/mod/1089/kaeno-traderscrolling)
 * [Brighter Interiors](https://sp-mod.com/mod/2613/brighter-interiors)
 * [CloudSix - Volumetric Clouds](https://sp-mod.com/mod/2567/cloudsix-volumetric-clouds)
+* [HollywoodFX](https://sp-mod.com/mod/2003/hollywoodfx)
 
 ## Waiting for 5.X
 * [SAIN](https://sp-mod.com/mod/791/sain-solarints-ai-modifications-full-ai-combat-system-replacement)
@@ -26,7 +27,6 @@
 * [Scorpion](https://sp-mod.com/mod/1348/scorpion)
 * [ABPS - Acid's Bot Placement System](https://sp-mod.com/mod/2097/abps-acids-bot-placement-system)
 * [WTT - Artem](https://sp-mod.com/mod/1023/wtt-artem)
-* [HollywoodFX](https://sp-mod.com/mod/2003/hollywoodfx)
 * [Better Thermal & Night Vision](https://sp-mod.com/mod/2531/better-thermal-night-vision)
 * [Picture in Picture Disabler](https://sp-mod.com/mod/2667/picture-in-picture-disabler)
 * [ORBIT](https://sp-mod.com/mod/2706/orbit)
